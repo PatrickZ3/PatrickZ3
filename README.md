@@ -1,8 +1,27 @@
-<h1 align="center">Hi 👋, I'm Patrick Lay</h1>
-<h3 align="center">Toronto Metropolitan University Graduate</h3>
-<h3 align="center">https://patlay.vercel.app/</h3>
-<h4 align="center">Progamming Languages: Python, TypeScript, JavaScript, Java</h4>
-<h4 align="center">Technologies: Git, AWS, Docker, Node.js, React.js, Next.js, Postgres</h4>
+name: Generate snake
 
+on:
+  schedule:
+    - cron: "0 0 * * *"   # runs once a day
+  workflow_dispatch:      # lets you run it manually
 
+permissions:
+  contents: write
 
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: Platane/snk@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-contribution-grid-snake.svg
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+
+      - uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
