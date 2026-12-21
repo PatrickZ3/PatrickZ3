@@ -37,39 +37,23 @@ hobbies: [photography, videography, gaming, lifting]
 
 <h3>🩺 Digital health tools <sub><sup>· 2 projects</sup></sub></h3>
 
-<img align="left" src="https://img.shields.io/badge/U-7F77DD?style=for-the-badge" />
-
 **[Udah?](https://udah-plum.vercel.app/)** · Medication tracker  
 Reminders, side-effect logs and a PDF report patients can bring to their doctor. Uses Health Canada's Drug Product Database, reads drug labels on the device and is built to WCAG 2.2 AA.  
 <sub><img src="https://img.shields.io/badge/Next.js-2d2b55?style=flat-square" /> <img src="https://img.shields.io/badge/TypeScript-2d2b55?style=flat-square" /> <img src="https://img.shields.io/badge/PostgreSQL-2d2b55?style=flat-square" /></sub>
-
-<br clear="left"/>
-
-<img align="left" src="https://img.shields.io/badge/N-7F77DD?style=for-the-badge" />
 
 **[Napas](https://napas-chi.vercel.app/)** · Air quality and mask advice  
 Turns live air-quality data into plain mask advice using Canada's official Air Quality Health Index. Collects no personal data.  
 <sub><img src="https://img.shields.io/badge/Next.js-2d2b55?style=flat-square" /> <img src="https://img.shields.io/badge/TypeScript-2d2b55?style=flat-square" /> <img src="https://img.shields.io/badge/Tailwind-2d2b55?style=flat-square" /></sub>
 
-<br clear="left"/>
-
 <h3>🚀 Digital products <sub><sup>· 2 projects</sup></sub></h3>
-
-<img align="left" src="https://img.shields.io/badge/K-7F77DD?style=for-the-badge" />
 
 **[Kompak](https://github.com/PatrickZ3/Kompak)** · Project management  
 Jira-style boards with drag-and-drop tasks and authentication.  
 <sub><img src="https://img.shields.io/badge/Next.js-2d2b55?style=flat-square" /> <img src="https://img.shields.io/badge/Supabase-2d2b55?style=flat-square" /> <img src="https://img.shields.io/badge/Prisma-2d2b55?style=flat-square" /></sub>
 
-<br clear="left"/>
-
-<img align="left" src="https://img.shields.io/badge/E-7F77DD?style=for-the-badge" />
-
 **Eventure** · Toronto Tech Week hackathon  
 Event-planning app; front end built in 8 hours with a 4-person team.  
 <sub><img src="https://img.shields.io/badge/Next.js-2d2b55?style=flat-square" /> <img src="https://img.shields.io/badge/OpenAI_API-2d2b55?style=flat-square" /> <img src="https://img.shields.io/badge/ElevenLabs-2d2b55?style=flat-square" /></sub>
-
-<br clear="left"/>
 
 <p align="center"><a href="https://patlay.vercel.app/"><img src="https://img.shields.io/badge/See_all_projects_→-7F77DD?style=for-the-badge" /></a></p>
 
