@@ -1,6 +1,12 @@
 <!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f766e,100:14b8a6&height=200&section=header&text=Patrick%20Lay&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Software%20%C2%B7%20Digital%20Health%20%C2%B7%20IT&descAlignY=58" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3C3489,100:7F77DD&height=160&section=header" />
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=36&duration=1&pause=100000&color=7F77DD&center=true&vCenter=true&repeat=false&width=500&height=60&lines=Patrick+Lay" alt="Patrick Lay" />
+  <br>
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&size=16&duration=1&pause=100000&color=8B949E&center=true&vCenter=true&repeat=false&width=500&height=30&lines=Software+%C2%B7+Digital+Health+%C2%B7+IT" alt="Software · Digital Health · IT" />
 </p>
 
 <!-- Icon links -->
@@ -79,5 +85,5 @@ hobbies: [photography, videography, gaming, lifting]
 
 <!-- Footer -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:14b8a6,100:0f766e&height=120&section=footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F77DD,100:3C3489&height=120&section=footer" />
 </p>
