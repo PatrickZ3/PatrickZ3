@@ -17,9 +17,9 @@
   <a href="https://github.com/PatrickZ3"><img height="40" src="https://skillicons.dev/icons?i=github" /></a>
 </p>
 
-<!-- Personal GIF: replace the link with your own GIF from giphy.com -->
+<!-- Personal GIF -->
 <p align="center">
-  <img height="200" src="https://giphy.com/gifs/freck-freckleston-freckleston1-ZSC7Padc60Irbs24gd" />
+  <img height="200" src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExcmprcmN2eGMycW10dm13dmpmdWppeXd6NHYycnNhNjJ0dWd0NjA2aSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/ZSC7Padc60Irbs24gd/giphy.gif" />
 </p>
 
 <h3>👨‍💻 About me</h3>
@@ -35,35 +35,43 @@ languages: [English, Indonesian, French (learning)]
 hobbies: [photography, videography, gaming, lifting]
 ```
 
-<h3>🩺 Digital health tools</h3>
+<h3>🩺 Digital health tools <sub><sup>· 2 projects</sup></sub></h3>
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h4><a href="https://udah-plum.vercel.app/">💊 Udah?</a></h4>
-      Medication tracker with reminders, side-effect logs and a PDF report for doctors. Uses Health Canada's Drug Product Database, reads drug labels on the device and is built to WCAG 2.2 AA.
-    </td>
-    <td width="50%" valign="top">
-      <h4><a href="https://napas-chi.vercel.app/">🌫️ Napas</a></h4>
-      Turns live air-quality data into plain mask advice, using Canada's official Air Quality Health Index. Collects no personal data.
-    </td>
-  </tr>
-</table>
+<img align="left" src="https://img.shields.io/badge/U-7F77DD?style=for-the-badge" />
 
-<h3>🚀 Digital products</h3>
+**[Udah?](https://udah-plum.vercel.app/)** · Medication tracker  
+Reminders, side-effect logs and a PDF report patients can bring to their doctor. Uses Health Canada's Drug Product Database, reads drug labels on the device and is built to WCAG 2.2 AA.  
+<sub><img src="https://img.shields.io/badge/Next.js-2d2b55?style=flat-square" /> <img src="https://img.shields.io/badge/TypeScript-2d2b55?style=flat-square" /> <img src="https://img.shields.io/badge/PostgreSQL-2d2b55?style=flat-square" /></sub>
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/PatrickZ3/Kompak">📋 Kompak</a></h4>
-      Jira-style project management app with drag-and-drop boards and authentication.
-    </td>
-    <td width="50%" valign="top">
-      <h4>🎟️ Eventure</h4>
-      Toronto Tech Week hackathon app: front end built in 8 hours with a 4-person team.
-    </td>
-  </tr>
-</table>
+<br clear="left"/>
+
+<img align="left" src="https://img.shields.io/badge/N-7F77DD?style=for-the-badge" />
+
+**[Napas](https://napas-chi.vercel.app/)** · Air quality and mask advice  
+Turns live air-quality data into plain mask advice using Canada's official Air Quality Health Index. Collects no personal data.  
+<sub><img src="https://img.shields.io/badge/Next.js-2d2b55?style=flat-square" /> <img src="https://img.shields.io/badge/TypeScript-2d2b55?style=flat-square" /> <img src="https://img.shields.io/badge/Tailwind-2d2b55?style=flat-square" /></sub>
+
+<br clear="left"/>
+
+<h3>🚀 Digital products <sub><sup>· 2 projects</sup></sub></h3>
+
+<img align="left" src="https://img.shields.io/badge/K-7F77DD?style=for-the-badge" />
+
+**[Kompak](https://github.com/PatrickZ3/Kompak)** · Project management  
+Jira-style boards with drag-and-drop tasks and authentication.  
+<sub><img src="https://img.shields.io/badge/Next.js-2d2b55?style=flat-square" /> <img src="https://img.shields.io/badge/Supabase-2d2b55?style=flat-square" /> <img src="https://img.shields.io/badge/Prisma-2d2b55?style=flat-square" /></sub>
+
+<br clear="left"/>
+
+<img align="left" src="https://img.shields.io/badge/E-7F77DD?style=for-the-badge" />
+
+**Eventure** · Toronto Tech Week hackathon  
+Event-planning app; front end built in 8 hours with a 4-person team.  
+<sub><img src="https://img.shields.io/badge/Next.js-2d2b55?style=flat-square" /> <img src="https://img.shields.io/badge/OpenAI_API-2d2b55?style=flat-square" /> <img src="https://img.shields.io/badge/ElevenLabs-2d2b55?style=flat-square" /></sub>
+
+<br clear="left"/>
+
+<p align="center"><a href="https://patlay.vercel.app/"><img src="https://img.shields.io/badge/See_all_projects_→-7F77DD?style=for-the-badge" /></a></p>
 
 <h3>🛠️ Tools and tech</h3>
 
@@ -74,11 +82,11 @@ hobbies: [photography, videography, gaming, lifting]
 <h3>📊 Stats</h3>
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=PatrickZ3&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PatrickZ3&layout=compact&theme=tokyonight&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=PatrickZ3&show_icons=true&theme=tokyonight&hide_border=true&title_color=7F77DD&icon_color=7F77DD" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PatrickZ3&layout=compact&theme=tokyonight&hide_border=true&title_color=7F77DD" />
 </p>
 
-<!-- Contribution snake (needs Step 2 below) -->
+<!-- Contribution snake -->
 <p align="center">
   <img src="https://raw.githubusercontent.com/PatrickZ3/PatrickZ3/output/github-contribution-grid-snake-dark.svg" />
 </p>
